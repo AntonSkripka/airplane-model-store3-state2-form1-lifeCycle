@@ -34,13 +34,13 @@ createRoot(document.getElementById('root')).render(
   // <StrictMode>
     <BrowserRouter basename="/airplane-model-store3-state2-form1-lifeCycle">
       <ThemeProvider theme={theme}>
-        <App />
+        {/* <App /> */}
         {/* <AppCounter /> */}
         {/* <AppFiltration1 /> */}
         {/* <AppFiltration2 /> */}
         {/* <AppFiltration3 /> */}
         {/* <AppFiltration4 /> */}
-        {/* <AppColorBox /> */}
+        <AppColorBox />
         {/* <AppUncontrolledElementsForm onSubmit={values => console.log(values)} /> */}
         {/* <AppControlledElementsForm /> */}
         {/* <AppComplexForm onSubmit={values => console.log(values)} /> */}

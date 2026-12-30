@@ -1,6 +1,6 @@
 // import { ColorBox } from "../ColorBox/ColorBox-1";
 // import { ColorBox } from "../ColorBox/ColorBox-2";
-import { ColorBox } from "../ColorBox/ColorBox-3-with-local-storage";
+import { ColorBoxLifeCycle } from "../ColorBoxLifeCycle/ColorBoxLifeCycle.jsx";
 
 const colorBoxOptions = [
   { label: 'red', color: '#ff0000' },
@@ -14,7 +14,7 @@ const colorBoxOptions = [
 
 export function AppColorBox() {
     return (
-        <ColorBox 
+        <ColorBoxLifeCycle 
         colorBoxes={colorBoxOptions} 
         />
     )
